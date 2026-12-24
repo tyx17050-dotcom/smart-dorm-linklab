@@ -11,6 +11,7 @@
 | 技术栈 | ArkTS / ArkUI（Stage 模型，API 17 · HarmonyOS 5.0.5） |
 | 持久化 | `@kit.ArkData` Preferences（`linklab_store` / `app_state_v1`） |
 | 测试 | Hypium 1.0.21 + hamock 1.0.0，本地单元测试 14 条（全部通过） |
+| 作者 | 陶雨翔（学号 20230313116 · 23物联1） |
 | GitHub | 账号 [tyx17050-dotcom](https://github.com/tyx17050-dotcom)，仓库 <https://github.com/tyx17050-dotcom/smart-dorm-linklab> |
 
 ---
@@ -208,5 +209,5 @@ Tests run: 14, Failure: 0, Error: 0, Pass: 14, Ignore: 0
 
 ## 11. 作者
 
-- 作者：tyx17050-dotcom（GitHub：<https://github.com/tyx17050-dotcom>），独立完成
+- 作者：陶雨翔（学号 20230313116，23物联1），GitHub：tyx17050-dotcom（<https://github.com/tyx17050-dotcom>），独立完成
 - 课程：鸿蒙高级应用开发工程师认证 · 2026—2027 学年第一学期
